@@ -1,0 +1,27 @@
+# SSH Keys and sensitive files
+*.pem
+*.key
+tencent_ubuntu
+id_rsa*
+
+# Large archives
+*.tar.gz
+*.zip
+*.tar
+
+# Logs
+*.log
+/tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Playwright temp files
+.playwright-cli/
+
+# Open-webui is a separate project (submodule or external)
+open-webui/
+
+# Temporary files
+!
